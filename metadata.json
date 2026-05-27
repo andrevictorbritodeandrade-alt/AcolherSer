@@ -1,0 +1,6 @@
+{
+  "name": "AcolherSer",
+  "description": "Diário eletrônico estruturado (RPD) com apoio de IA para o autocuidado de André Brito e acompanhamento com a psicóloga Dra. Janaina Valente.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

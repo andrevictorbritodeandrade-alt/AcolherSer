@@ -1,0 +1,31 @@
+{
+  "entities": {
+    "Registro": {
+      "title": "Registro de Pensamento",
+      "description": "Um registro individual do Diário de Pensamentos e Emoções de TCC",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "description": "ID único do registro" },
+        "ownerId": { "type": "string", "description": "UID de autenticação do usuário dono do registro" },
+        "data": { "type": "string", "description": "Data no formato YYYY-MM-DD" },
+        "hora": { "type": "string", "description": "Hora no formato HH:MM" },
+        "situacao": { "type": "string", "description": "Situação ativadora" },
+        "pensamentoAutomatico": { "type": "string", "description": "Pensamento automático disfuncional" },
+        "emocoes": { "type": "string", "description": "Sensações corporais e emoções relatadas" },
+        "respostaAlternativa": { "type": "string", "description": "Resposta racional alternativa" },
+        "distorcoesDetectadas": {
+          "type": "array",
+          "description": "Lista de distorções cognitivas mapeadas"
+        },
+        "analiseIA": { "type": "string", "description": "Análise explicativa gerada pelo Gemini" }
+      },
+      "required": ["id", "ownerId", "data", "hora", "situacao", "pensamentoAutomatico"]
+    }
+  },
+  "firestore": {
+    "/registros/{registroId}": {
+      "schema": "Registro",
+      "description": "Coleção de registros individuais de TCC associados aos usuários"
+    }
+  }
+}
